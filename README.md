@@ -1,5 +1,5 @@
-# healthcare-data-portfolio
-Healthcare Data Analytics Portfolio – SQL, Python, Excel and Power BI
+# Healthcare Data Analytics Portfolio
+
 Welcome to my Healthcare Data Analytics Portfolio!
 
 I am a Psychologist with academic experience in data analysis, statistical methods, and scientific research. My background has provided me with a strong foundation in analytical thinking, data interpretation, and evidence-based decision-making.
@@ -8,56 +8,45 @@ I am particularly interested in applying these skills to healthcare data analyti
 
 My goal is to contribute to data-driven research and decision-making, particularly in healthcare and clinical contexts.
 
-Technical Skills
+## Technical Skills
 
-SQL: SQLite, queries, JOINs, filtering and data exploration.
+- **SQL:** SQLite, queries, JOINs, filtering and data exploration.
+- **Python:** Pandas fundamentals and data manipulation.
+- **Data Visualization:** Power BI fundamentals.
+- **Data Management:** DBeaver, SQLite and Excel.
 
-Python: Pandas fundamentals and data manipulation.
+## Projects
 
-Data Visualization: Power BI fundamentals.
-
-Data Management: DBeaver, SQLite and Excel.
-
-Projects
-
-Project 01 – ICU Patient Survival Analysis
+### Project 01 – ICU Patient Survival Analysis
 
 Analysis of a healthcare dataset containing 91,713 ICU patient records.
 
-Objectives:
+**Objectives:**
+- Explore patient characteristics and clinical data.
+- Investigate relationships between variables and patient outcomes.
+- Practice SQL queries and data analysis.
+- Develop data-driven insights through visualization.
 
-Explore patient characteristics and clinical data.
+**Tools:** SQLite, DBeaver, SQL, Excel and Python.
 
-Investigate relationships between variables and patient outcomes.
+**Status:** In progress.
 
-Practice SQL queries and data analysis.
-
-Develop data-driven insights through visualization.
-
-Tools: SQLite, DBeaver, SQL, Excel and Python.
-
-Status: In progress.
-
-Learning and Development
+## Learning and Development
 
 Currently expanding practical knowledge in:
 
-SQL and relational databases.
+- SQL and relational databases.
+- Python for data analysis.
+- Healthcare data analytics.
+- Power BI and data visualization.
 
-Python for data analysis.
+## Professional Interests
 
-Healthcare data analytics.
+- Healthcare Analytics
+- Clinical Data Analysis
+- Research Data Analysis
+- Data Analytics
 
-Power BI and data visualization.
+---
 
-Professional Interests
-
-Healthcare Analytics
-
-Clinical Data Analysis
-
-Research Data Analysis
-
-Data Analytics
-
-This portfolio showcases academic knowledge, practical projects, and continuous development in healthcare data analytics.
+*This portfolio showcases academic knowledge, practical projects, and continuous development in healthcare data analytics.*
